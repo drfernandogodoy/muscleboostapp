@@ -1,0 +1,5 @@
+{
+  "name": "MuscleBooster",
+  "description": "A web application for GLP-1 medication users to manage weight, body composition, and receive guidance on maintaining muscle mass through AI-powered meal plans and expert consultations.",
+  "requestFramePermissions": []
+}
